@@ -1,0 +1,132 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="browser-container">
+        <div class="browser-header">
+            <div class="browser-buttons">
+                <div class="browser-button close" id="closeButton"></div>
+                <div class="browser-button minimize" id="fullscreenButton"></div>
+                <div class="browser-button maximize" id="minimizeButton"></div>
+            </div>
+            <div class="navigation-buttons">
+                <div class="nav-button" id="backButton">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z" />
+                    </svg>
+                </div>
+                <div class="nav-button" id="forwardButton">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" />
+                    </svg>
+                </div>
+                <div class="nav-button" id="refreshButton">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M17.65,6.35C16.2,4.9 14.21,4 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20C15.73,20 18.84,17.45 19.73,14H17.65C16.83,16.33 14.61,18 12,18A6,6 0 0,1 6,12A6,6 0 0,1 12,6C13.66,6 15.14,6.69 16.22,7.78L13,11H20V4L17.65,6.35Z" />
+                    </svg>
+                </div>
+            </div>
+            <div class="address-bar">https://kaliel-selhorst.com</div>
+            <div class="profile-picture" title="Kaliel Selhorst"></div>
+        </div>
+        <div class="browser-content">
+            <main class="container">
+                <div class="profile-sidebar">
+                    <div class="profile">
+                        <img src="imagens/foto perfil.jpg" alt="Profile picture of Kaliel Selhorst" class="profile-image" width="80" height="80">
+                        <h1>Kaliel Selhorst</h1>
+                        <p class="username" id="usernameLink">@selhorskaliel</p>
+                    </div>
+                    <div class="bio">
+                        <p>Full Stack Developer passionate about creating innovative solutions. Always looking for new challenges and learning opportunities.</p>
+                    </div>
+                </div>
+                <div class="main-content">
+                    <div class="skills">
+                        <h2>Skills</h2>
+                        <div class="skills-list">
+                            <span class="skill">HTML</span>
+                            <span class="skill">CSS</span>
+                            <span class="skill">JavaScript</span>
+                            <span class="skill">Ruby</span>
+                            <span class="skill">Scratch</span>
+                            <span class="skill">C</span>
+                            <span class="skill">Arrays</span>
+                            <span class="skill">AI</span>
+                            <span class="skill">SQL</span>
+                            <span class="skill">Flask</span>
+                            <span class="skill">Python</span>
+                            <span class="skill">Dart</span>
+                        </div>
+                    </div>
+                    <div class="skills">
+                        <h2>Languages I Speak</h2>
+                        <div class="skills-list">
+                            <span class="skill">🇧🇷 Portuguese (native)</span>
+                            <span class="skill">🇺🇸 English (B1)</span>
+                            <span class="skill">🇮🇹 Italian (B2)</span>
+                            <span class="skill">🇷🇺 Russian (B2)</span>
+                            <span class="skill">🇩🇪 German (beginner)</span>
+                        </div>
+                    </div>
+                    <div class="projects">
+                        <h2>Featured Projects</h2>
+                        <div class="project" id="aboutMeProject">
+                            <div class="project-info">
+                                <h3>Learn more about me</h3>
+                                <p>Discover my journey, experiences, and what motivates me as a developer.</p>
+                                <div class="language-indicator">
+                                    <span class="language-dot" style="background-color: #ff6b6b;"></span>
+                                    <span class="language-name">Story</span>
+                                </div>
+                                <div class="language-indicator">
+                                    <span class="language-dot" style="background-color: #4ecdc4;"></span>
+                                    <span class="language-name">Experience</span>
+                                </div>
+                                <div class="language-indicator">
+                                    <span class="language-dot" style="background-color: #45b7d1;"></span>
+                                    <span class="language-name">Passion</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="project">
+                            <div class="project-info">
+                                <h3>My Projects</h3>
+                                <p>College, Personal, and Work Projects</p>
+                                <div class="language-indicator">
+                                    <span class="language-dot" style="background-color: #f1e05a;"></span>
+                                    <span class="language-name">Personal</span>
+                                </div>
+                                <div class="language-indicator">
+                                    <span class="language-dot" style="background-color: #e34c26;"></span>
+                                    <span class="language-name">College</span>
+                                </div>
+                                <div class="language-indicator">
+                                    <span class="language-dot" style="background-color: #563d7c;"></span>
+                                    <span class="language-name">Work</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="project" id="certificatesProject">
+                            <div class="project-info">
+                                <h3>Certificates</h3>
+                                <p>Certificates from completed courses and trainings.</p>
+                                <span class="language-dot" style="background-color: #00B4AB;"></span>
+                                <span>Certifications</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

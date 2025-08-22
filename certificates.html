@@ -1,0 +1,230 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificates</title>
+<link rel="stylesheet" href="certificado.css">
+</head>
+<body>
+    <div class="browser-container">
+        <div class="browser-header">
+            <div class="browser-buttons">
+                <div class="browser-button close" id="closeButton"></div>
+                <div class="browser-button minimize" id="fullscreenButton"></div>
+                <div class="browser-button maximize" id="minimizeButton"></div>
+            </div>
+            <div class="navigation-buttons">
+                <div class="nav-button" id="backButton">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z" />
+                    </svg>
+                </div>
+                <div class="nav-button" id="forwardButton">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" />
+                    </svg>
+                </div>
+                <div class="nav-button" id="refreshButton">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M17.65,6.35C16.2,4.9 14.21,4 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20C15.73,20 18.84,17.45 19.73,14H17.65C16.83,16.33 14.61,18 12,18A6,6 0 0,1 6,12A6,6 0 0,1 12,6C13.66,6 15.14,6.69 16.22,7.78L13,11H20V4L17.65,6.35Z" />
+                    </svg>
+                </div>
+            </div>
+            <div class="address-bar">https://kaliel-selhorst.com/certificates</div>
+            <div class="profile-picture" title="Kaliel Selhorst"></div>
+        </div>
+        <div class="browser-content">
+            <div class="container">
+                <div class="back-button" id="backButtonLink">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z" />
+                    </svg>
+                    Back to portfolio
+                </div>
+                <h1>Certificates</h1>
+                <div class="certificates-grid">
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">CC50 – Computer Science</h3>
+                        <div class="certificate-issuer">Harvard - Fundação Estudar</div>
+                        <p class="certificate-description">Introductory Computer Science course based on Harvard's CS50, covering algorithms, programming logic, C, Python, SQL, web development, and fundamentals of security and networks.</p>
+                        <img src="imagens/certificados/Harvard certificado.png" alt="Harvard Certificate" class="certificate-image" width="265" height="150" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Advanced Java Development with Agile</h3>
+                        <div class="certificate-issuer">ITA - Instituto Tecnológico de Aeronáutica</div>
+                        <p class="certificate-description">Course focused on advanced Java APIs, Java 8 (lambdas), Servlets, JSP, MVC, testing with Selenium, and database integration via JDBC and DBUnit.</p>
+                        <img src="https://websim.creation.engine/python-data-science.jpg" alt="ITA Certificate" class="certificate-image"  width="265" height="150" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">TONNIE – Java and AI in Europe</h3>
+                        <div class="certificate-issuer">DIO</div>
+                        <p class="certificate-description">International free bootcamp focused on Java, Artificial Intelligence, and DevOps, involving mentoring, practical challenges, and development of 9 portfolio projects, with networking and certification.</p>
+                        <img src="https://websim.creation.engine/ai-certificate.jpg" alt="JAVA and AI in Europe Certificate" class="certificate-image"  width="265" height="150" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Next.js</h3>
+                        <div class="certificate-issuer">Rocketseat</div>
+                        <p class="certificate-description">Complete track on SSR, SSG, ISR, routing (Pages and App Router), React Server Components, and creation of professional landing page and blog.</p>
+                        <img src="https://websim.creation.engine/flutter-certificate.jpg" alt="Next Certificate" class="certificate-image" width="265" height="150" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">DevOps</h3>
+                        <div class="certificate-issuer">Rocketseat</div>
+                        <p class="certificate-description">Immersion in DevOps culture (CALMS), IaC, CI/CD, observability, Docker, Kubernetes, Terraform, and AWS, Azure, and GCP clouds, with practical applied projects.</p>
+                        <img src="https://websim.creation.engine/js-advanced-certificate.jpg" alt="DevOps Certificate" class="certificate-image" width="265" height="150" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">AI Development</h3>
+                        <div class="certificate-issuer">Rocketseat</div>
+                        <p class="certificate-description">Fundamentals of AI and Machine Learning, statistics, data analysis, and practical creation of models with algorithms applied to real cases.</p>
+                        <img src="https://websim.creation.engine/logica-programacao.jpg" alt="Programming Logic Certificate" class="certificate-image" width="265" height="150" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Tech Lead</h3>
+                        <div class="certificate-issuer">Rocketseat</div>
+                        <p class="certificate-description">Technical leadership, strategic vision, code review, data-driven decisions, metrics, product design, feedback culture, emotional intelligence, and assertive communication.</p>
+                        <img src="https://websim.creation.engine/logica-programacao.jpg" alt="Programming Logic Certificate" class="certificate-image" width="265" height="150" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Information Security</h3>
+                        <div class="certificate-issuer">UNIVESP</div>
+                        <p class="certificate-description">Introductory course on information security, covering malware, viruses, and firewalls.</p>
+                        <img src="imagens/certificados/certificado segurança da informação.png" alt="Information Security Certificate" class="certificate-image" width="250" height="350" onclick="showCertificate(this.src)">
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">HTML & CSS</h3>
+                        <div class="certificate-issuer">RBtech</div>
+                        <p class="certificate-description">Introductory HTML & CSS course with a duration of 4h and 21 min.</p>
+                        <img src="imagens/certificados/certificado html e css.png" alt="HTML & CSS Certificate" class="certificate-image" width="250" height="350" onclick="showCertificate(this.src)">
+                    </div>
+                                        
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">English</h3>
+                        <div class="certificate-issuer">UNIVESP</div>
+                        <p class="certificate-description">Complete English fluency course, with a B2 proficiency level.</p>
+                        <img src="imagens/certificados/certificado italiano.png" alt="English Certificate" class="certificate-image" width="250" height="350" onclick="showCertificate(this.src)">
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Italian</h3>
+                        <div class="certificate-issuer">Fluency TV</div>
+                        <p class="certificate-description">Complete Italian fluency course, with a B2 proficiency level.</p>
+                        <img src="imagens/certificados/certificado italiano.png" alt="Italian Certificate" class="certificate-image" width="250" height="350" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Russian</h3>
+                        <div class="certificate-issuer">RussiaNet</div>
+                        <p class="certificate-description">Complete fluency course in the Slavic language, with a B2 proficiency level.</p>
+                        <img src="imagens/certificados/certificado russo.png" alt="Russian Certificate" class="certificate-image" width="250" height="350" onclick="showCertificate(this.src)">
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2025</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Cryptoassets Operation</h3>
+                        <div class="certificate-issuer">Cursa</div>
+                        <p class="certificate-description">Course presenting the operation of cryptoassets in the financial market, showing investment analysis and introduction to Blockchain.</p>
+                        <img src="imagens/certificados/certificado criptomoeda.png" alt="Cryptoassets Certificate" class="certificate-image" width="250" height="350" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2024</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Pharmacology</h3>
+                        <div class="certificate-issuer">IFcursos</div>
+                        <p class="certificate-description">Introductory Pharmacology course, covering drug composition, utility, and use in patients.</p>
+                        <img src="imagens/certificados/certificado farmaculogia.png" alt="Pharmacology Certificate" class="certificate-image" width="250" height="350" onclick="showCertificate(this.src)">
+                    </div>
+
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <div class="certificate-date">2023</div>
+                            <span class="certificate-badge badge-online">Online</span>
+                        </div>
+                        <h3 class="certificate-title">Graphic Design</h3>
+                        <div class="certificate-issuer">Young Entrepreneur</div>
+                        <p class="certificate-description">Learned the following programs in the course: PHOTOSHOP CC 2021, COREL DRAW X8, TOTAL DESIGN CONCEPTS, PHOTOSHOP CC - TOTAL IMAGE ENGINEERING, PHOTOSHOP CC 3D AND VIDEO, ADOBE LIGHTROOM CS6, PHOTOSHOP - PRINCIPLES OF PHOTO EDITING, PHOTOSHOP - CAMERA RAW, FASHION ILLUSTRATION WITH ADOBE ILLUSTRATOR, MATTE PAINTING - REALISTIC PAINTING, INDESIGN CC, ILLUSTRATOR CC, DESIGN THINKING, VIRTUAL SCENARIOS AND DIGITAL PAINTING, LOGO AND PRINTED MATERIAL CREATION, TOTAL PRODUCT DESIGN.</p>
+                        <img src="imagens/certificados/desing grafico.png" alt="Design Certificate" class="certificate-image" width="290" height="250" onclick="showCertificate(this.src)">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+function showCertificate(src) {
+    const modal = document.createElement('div');
+    modal.className = 'modal';
+    modal.innerHTML = `<img src="${src}" alt="Certificate preview">`;
+    
+    modal.addEventListener('click', () => {
+        document.body.removeChild(modal);
+    });
+
+    document.body.appendChild(modal);
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
